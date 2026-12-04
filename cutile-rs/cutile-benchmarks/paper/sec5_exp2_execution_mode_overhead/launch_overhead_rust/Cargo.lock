@@ -154,7 +154,7 @@ dependencies = [
 
 [[package]]
 name = "cuda-async"
-version = "0.2.0"
+version = "0.6.1"
 dependencies = [
  "anyhow",
  "cuda-bindings",
@@ -168,7 +168,7 @@ dependencies = [
 
 [[package]]
 name = "cuda-bindings"
-version = "0.2.0"
+version = "0.6.1"
 dependencies = [
  "bindgen",
  "libloading",
@@ -180,7 +180,7 @@ dependencies = [
 
 [[package]]
 name = "cuda-core"
-version = "0.2.0"
+version = "0.6.1"
 dependencies = [
  "anyhow",
  "cuda-bindings",
@@ -190,11 +190,11 @@ dependencies = [
 
 [[package]]
 name = "cuda-repr"
-version = "0.5.0"
+version = "0.6.1"
 
 [[package]]
 name = "cutile"
-version = "0.2.0"
+version = "0.6.1"
 dependencies = [
  "anyhow",
  "cuda-async",
@@ -212,7 +212,7 @@ dependencies = [
 
 [[package]]
 name = "cutile-compiler"
-version = "0.2.0"
+version = "0.6.1"
 dependencies = [
  "anyhow",
  "cuda-async",
@@ -231,7 +231,7 @@ dependencies = [
 
 [[package]]
 name = "cutile-ir"
-version = "0.2.0"
+version = "0.6.1"
 dependencies = [
  "half",
  "indexmap",
@@ -240,7 +240,7 @@ dependencies = [
 
 [[package]]
 name = "cutile-macro"
-version = "0.2.0"
+version = "0.6.1"
 dependencies = [
  "convert_case",
  "cutile-compiler",
